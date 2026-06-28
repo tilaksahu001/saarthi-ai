@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saarthi AI</title>
+</head>
+<body>
+
+<h2>Saarthi AI Web Chat</h2>
+
+<input id="msg" placeholder="Type message">
+<button onclick="send()">Send</button>
+
+<pre id="chat"></pre>
+
+<script>
+async function send(){
+
+    let msg = document.getElementById("msg").value;
+
+    let res = await fetch("http://127.0.0.1:5000/chat", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({message: msg})
+    });
+
+    let data = await res.json();
+
+    document.getElementById("chat").innerText += 
+        "You: " + msg + "\nAI: " + data.response + "\n\n";
+}
+</script>
+
+</body>
+</html>

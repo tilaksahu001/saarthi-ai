@@ -1,0 +1,138 @@
+Saarthi AI Log Started
+==================================================
+[2026-06-27 23:26:08] [INFO] Saarthi started
+[2026-06-27 23:26:08] [WARNING] This is a warning test
+[2026-06-27 23:26:08] [ERROR] This is an error test
+[2026-06-27 23:32:22] [INFO] Settings loaded successfully
+[2026-06-27 23:32:22] [INFO] Settings saved successfully
+[2026-06-27 23:32:22] [INFO] Setting updated: ai.temperature = 0.9
+[2026-06-27 23:35:37] [INFO] Ollama request sent to model: qwen2.5:1.5b
+[2026-06-27 23:35:39] [ERROR] Ollama error: Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download
+[2026-06-27 23:48:00] [INFO] Memory loaded
+[2026-06-27 23:50:03] [INFO] User message added to conversation history
+[2026-06-27 23:50:03] [INFO] AI message added to conversation history
+[2026-06-28 00:01:13] [INFO] Memory loaded
+[2026-06-28 00:05:07] [INFO] Memory loaded
+[2026-06-28 00:07:22] [INFO] Memory loaded
+[2026-06-28 00:09:50] [INFO] Memory loaded
+[2026-06-28 00:46:00] [INFO] CLI started
+[2026-06-28 00:50:46] [INFO] User: 1 → test system
+[2026-06-28 00:50:46] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:46] [INFO] User: 2 → memory
+[2026-06-28 00:50:46] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:52] [INFO] User: 3 → chat
+[2026-06-28 00:50:52] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:54] [INFO] User: 1
+[2026-06-28 00:50:54] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:55] [INFO] User: 2
+[2026-06-28 00:50:56] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:56] [INFO] User: 
+[2026-06-28 00:50:56] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:50:57] [INFO] User: 3
+[2026-06-28 00:50:57] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:51:05] [INFO] System health check started
+[2026-06-28 00:51:14] [INFO] User: hii
+[2026-06-28 00:51:14] [ERROR] Brain error: 'MemoryManager' object has no attribute 'get_all_memory'
+[2026-06-28 00:54:24] [INFO] CLI started
+[2026-06-28 01:07:07] [INFO] CLI started
+[2026-06-28 01:24:31] [INFO] Memory Manager initialized
+[2026-06-28 01:29:44] [INFO] Memory Manager initialized
+[2026-06-28 01:32:11] [INFO] Memory Manager initialized
+[2026-06-28 01:35:16] [INFO] Memory Manager initialized
+[2026-06-28 01:37:17] [INFO] Memory Manager initialized
+[2026-06-28 01:37:17] [INFO] Tool Router initialized
+[2026-06-28 01:37:17] [INFO] WebSearch module initialized
+[2026-06-28 01:37:17] [INFO] BrainCore initialized successfully
+[2026-06-28 01:37:17] [INFO] Settings Manager initialized
+[2026-06-28 01:37:17] [INFO] Plugin Manager initialized
+[2026-06-28 01:37:17] [INFO] Model Manager initialized
+[2026-06-28 01:37:17] [INFO] Saarthi Brain Initialized
+[2026-06-28 01:37:17] [INFO] Loading plugins...
+[2026-06-28 01:37:17] [INFO] CLI started
+[2026-06-28 01:38:17] [INFO] Memory Manager initialized
+[2026-06-28 01:38:17] [INFO] Tool Router initialized
+[2026-06-28 01:38:17] [INFO] WebSearch module initialized
+[2026-06-28 01:38:17] [INFO] BrainCore initialized successfully
+[2026-06-28 01:38:17] [INFO] Settings Manager initialized
+[2026-06-28 01:38:17] [INFO] Plugin Manager initialized
+[2026-06-28 01:38:17] [INFO] Model Manager initialized
+[2026-06-28 01:38:17] [INFO] Saarthi Brain Initialized
+[2026-06-28 01:38:17] [INFO] Loading plugins...
+[2026-06-28 01:38:17] [INFO] CLI started
+[2026-06-28 01:40:54] [INFO] Memory Manager initialized
+[2026-06-28 01:42:17] [INFO] Memory Manager initialized
+[2026-06-28 01:45:35] [INFO] Memory Manager initialized
+[2026-06-28 01:47:18] [INFO] Memory Manager initialized
+[2026-06-28 01:47:18] [INFO] WebSearch module initialized
+[2026-06-28 01:47:18] [INFO] BrainCore initialized successfully
+[2026-06-28 01:47:18] [INFO] Settings Manager initialized
+[2026-06-28 01:47:18] [INFO] Plugin Manager initialized
+[2026-06-28 01:47:18] [INFO] Model Manager initialized
+[2026-06-28 01:47:18] [INFO] Saarthi Brain Initialized
+[2026-06-28 01:47:18] [INFO] Loading plugins...
+[2026-06-28 01:47:18] [INFO] CLI started
+[2026-06-28 01:50:11] [INFO] Memory Manager initialized
+[2026-06-28 01:50:11] [INFO] WebSearch module initialized
+[2026-06-28 01:50:11] [INFO] BrainCore initialized successfully
+[2026-06-28 01:50:11] [INFO] Settings Manager initialized
+[2026-06-28 01:50:11] [INFO] Plugin Manager initialized
+[2026-06-28 01:50:11] [INFO] Model Manager initialized
+[2026-06-28 01:50:11] [INFO] Saarthi Brain Initialized
+[2026-06-28 01:50:11] [INFO] Loading plugins...
+[2026-06-28 01:50:11] [INFO] Saarthi Brain Initialized
+[2026-06-28 01:50:11] [INFO] Loading plugins...
+[2026-06-28 01:51:47] [INFO] Memory Manager initialized
+[2026-06-28 01:51:47] [INFO] WebSearch module initialized
+[2026-06-28 01:51:47] [INFO] BrainCore initialized successfully
+[2026-06-28 01:51:47] [INFO] Brain initialized
+[2026-06-28 01:51:47] [INFO] Brain initialized
+[2026-06-28 01:51:58] [INFO] User Input Received: hii
+[2026-06-28 01:51:58] [INFO] Chat mode: chat
+[2026-06-28 01:51:58] [ERROR] Chat error: 'OllamaClient' object has no attribute 'generate'
+[2026-06-28 01:55:39] [INFO] Memory Manager initialized
+[2026-06-28 01:56:34] [INFO] Memory Manager initialized
+[2026-06-28 01:58:06] [INFO] Memory Manager initialized
+[2026-06-28 01:58:06] [INFO] WebSearch module initialized
+[2026-06-28 01:58:06] [INFO] BrainCore initialized
+[2026-06-28 01:58:06] [INFO] Brain initialized
+[2026-06-28 01:58:06] [INFO] Brain initialized
+[2026-06-28 01:59:51] [INFO] Memory Manager initialized
+[2026-06-28 02:07:23] [INFO] Memory Manager initialized
+[2026-06-28 02:07:23] [INFO] WebSearch module initialized
+[2026-06-28 02:07:23] [INFO] BrainCore initialized
+[2026-06-28 02:07:23] [INFO] Brain initialized
+[2026-06-28 02:07:23] [INFO] Brain initialized
+[2026-06-28 02:07:46] [INFO] User Input: hii
+[2026-06-28 02:07:46] [INFO] Chat mode: chat
+[2026-06-28 02:07:46] [INFO] Using model: llama3
+[2026-06-28 10:43:55] [INFO] Memory Manager initialized
+[2026-06-28 10:46:29] [INFO] Memory Manager initialized
+[2026-06-28 10:48:17] [INFO] Memory Manager initialized
+[2026-06-28 10:48:17] [INFO] WebSearch module initialized
+[2026-06-28 10:48:17] [INFO] BrainCore initialized
+[2026-06-28 10:48:17] [INFO] Brain initialized
+[2026-06-28 10:48:17] [INFO] Brain initialized
+[2026-06-28 10:49:06] [INFO] Memory Manager initialized
+[2026-06-28 10:49:06] [INFO] BrainCore initialized
+[2026-06-28 10:49:06] [INFO] Brain initialized
+[2026-06-28 10:49:06] [INFO] Brain initialized
+[2026-06-28 10:50:29] [INFO] Memory Manager initialized
+[2026-06-28 10:50:29] [INFO] BrainCore initialized
+[2026-06-28 10:50:29] [INFO] Brain initialized
+[2026-06-28 10:50:29] [INFO] Brain initialized
+[2026-06-28 10:50:52] [INFO] User Input: “what is python”
+[2026-06-28 10:50:52] [INFO] Model: llama3
+[2026-06-28 11:04:06] [INFO] Memory Manager initialized
+[2026-06-28 11:04:06] [INFO] BrainCore initialized
+[2026-06-28 11:09:59] [INFO] Memory Manager initialized
+[2026-06-28 12:26:47] [INFO] Memory Manager initialized
+[2026-06-28 12:28:31] [INFO] Memory Manager ready
+[2026-06-28 12:28:31] [INFO] BrainCore initialized
+[2026-06-28 12:28:40] [INFO] User Input: hii
+[2026-06-28 14:40:57] [INFO] Memory Manager ready
+[2026-06-28 14:40:57] [INFO] BrainCore initialized
+[2026-06-28 14:50:54] [INFO] Memory Manager ready
+[2026-06-28 14:50:54] [INFO] BrainCore initialized
+[2026-06-28 14:52:14] [INFO] Memory Manager ready
+[2026-06-28 14:52:14] [INFO] BrainCore initialized
+[2026-06-28 16:04:32] [ERROR] None

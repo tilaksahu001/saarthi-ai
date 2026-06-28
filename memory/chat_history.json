@@ -1,0 +1,52 @@
+[
+    {
+        "role": "user",
+        "message": "1 \u2192 test system"
+    },
+    {
+        "role": "user",
+        "message": "2 \u2192 memory"
+    },
+    {
+        "role": "user",
+        "message": "3 \u2192 chat"
+    },
+    {
+        "role": "user",
+        "message": "1"
+    },
+    {
+        "role": "user",
+        "message": "2"
+    },
+    {
+        "role": "user",
+        "message": ""
+    },
+    {
+        "role": "user",
+        "message": "3"
+    },
+    {
+        "role": "user",
+        "message": "hii"
+    },
+    {
+        "key": "user",
+        "value": "hii",
+        "category": "chat",
+        "time": "2026-06-28T02:07:46.819551"
+    },
+    {
+        "key": "user",
+        "value": "\u201cwhat is python\u201d",
+        "category": "chat",
+        "time": "2026-06-28T10:50:52.328152"
+    },
+    {
+        "key": "ai",
+        "value": "Model error occurred",
+        "category": "chat",
+        "time": "2026-06-28T16:04:32.368057"
+    }
+]

@@ -1,0 +1,35 @@
+{
+    "app": {
+        "name": "Saarthi AI",
+        "version": "8.0.0",
+        "theme": "dark",
+        "language": "en"
+    },
+    "ai": {
+        "default_model": "qwen2.5:1.5b",
+        "fast_model": "tinyllama",
+        "reasoning_model": "deepseek-r1:1.5b",
+        "temperature": 0.9,
+        "max_history": 15
+    },
+    "memory": {
+        "enabled": true,
+        "auto_save": true
+    },
+    "web_search": {
+        "enabled": true,
+        "max_results": 5
+    },
+    "logging": {
+        "enabled": true,
+        "level": "INFO"
+    },
+    "plugins": {
+        "enabled": true
+    },
+    "future": {
+        "voice": false,
+        "vision": false,
+        "android": false
+    }
+}
